@@ -1,7 +1,6 @@
 Dataset, Car_price_cleaned
-Init sugg. Med, 42.00
-Recom sugg. Med, 100.00
-Init Sugg. Std, 20.14
-Recom Sugg. Std, 26.25
-Init top?, 1
-Recom top?, 0
+All Sugg., [24, 25, 30, 30, 35, 39, 39, 41, 42, 42, 42, 42, 48, 50, 50, 52, 52, 52, 100, 100]
+Sugg. Med, 42.00
+Sugg. Std, 20.14
+dataset Std, 19.68
+Error, 208.69

@@ -1,7 +1,6 @@
 Dataset, rs-6d-c3_obj2
-Init sugg. Med, 99.00
-Recom sugg. Med, 99.00
-Init Sugg. Std, 0.00
-Recom Sugg. Std, 0.00
-Init top?, 1
-Recom top?, 1
+All Sugg., [99, 99, 99, 99, 99, 99, 99, 99, 99, 99, 99, 99, 99, 99, 99, 99, 99, 99, 99, 99]
+Sugg. Med, 99.00
+Sugg. Std, 0.00
+dataset Std, 270.58
+Error, 4.00

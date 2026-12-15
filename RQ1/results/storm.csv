@@ -1,7 +1,6 @@
 Dataset, storm
-Init sugg. Med, 99.00
-Recom sugg. Med, 99.00
-Init Sugg. Std, 0.45
-Recom Sugg. Std, 0.31
-Init top?, 1
-Recom top?, 1
+All Sugg., [98, 99, 99, 99, 99, 99, 99, 99, 99, 99, 99, 99, 99, 99, 99, 99, 99, 100, 100, 100]
+Sugg. Med, 99.00
+Sugg. Std, 0.45
+dataset Std, 141.14
+Error, 4.47

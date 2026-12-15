@@ -1,7 +1,6 @@
 Dataset, Wine_quality
-Init sugg. Med, 51.00
-Recom sugg. Med, 49.00
-Init Sugg. Std, 18.00
-Recom Sugg. Std, 24.92
-Init top?, 1
-Recom top?, 1
+All Sugg., [31, 33, 37, 41, 41, 44, 45, 45, 46, 49, 51, 51, 53, 57, 63, 67, 76, 76, 91, 94]
+Sugg. Med, 51.00
+Sugg. Std, 18.00
+dataset Std, 31.94
+Error, 200.90

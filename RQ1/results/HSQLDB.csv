@@ -1,7 +1,6 @@
 Dataset, HSQLDB
-Init sugg. Med, 98.00
-Recom sugg. Med, 99.00
-Init Sugg. Std, 6.07
-Recom Sugg. Std, 0.51
-Init top?, 1
-Recom top?, 0
+All Sugg., [82, 82, 82, 97, 98, 98, 98, 98, 98, 98, 98, 98, 99, 99, 99, 99, 99, 99, 99, 100]
+Sugg. Med, 98.00
+Sugg. Std, 6.07
+dataset Std, 134.26
+Error, 30.56

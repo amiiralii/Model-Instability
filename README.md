@@ -1,276 +1,47 @@
-# Instability in search-based software engineering. Tolerated Noise or Manageable Property?
+# Can We Trust One Run? Measuring and Managing Instability in SE Optimization
 
-> **To be submitted to TSE**
+Amirali Rayegan, Lunxiao Li, and Tim Menzies · North Carolina State University
 
----
+This repository accompanies the study of EZR, an active-learning optimizer, on 127 MOOT datasets. We compare 20 runs per dataset and configuration. A recommendation can have similar quality across runs even when the trees use different features or disagree on individual predictions.
 
-## Overview
+## Results and research questions
 
-Software engineering optimizers increasingly guide practical decisions such as configuration tuning, test prioritization, and project planning. Yet repeated runs of the same optimizer can produce **different recommendations**, leaving practitioners unsure which advice to trust.
-
-This repository contains all code, data, and results for a large-scale empirical study of **recommendation instability** across **127 multi-objective SE optimization problems (12,700 test cases)**. We:
-
-- Distinguish **structural instability** (changes in the learned model) from **performance instability** (changes in the outcomes of recommended solutions)
-- Show that performance instability is the norm — under default settings, repeated runs agree on only **2.9%** of test cases
-- Demonstrate that structural instability is unavoidable due to the **Rashomon Effect**
-- Identify interventions that improve performance stability by around 36% on average on all datasets.
-- Show that a data-inherent floor on stability exists, even for methods designed to be stable
-
----
-
-## Repository Structure
-
-```
-.
-├── README.md
-├── requirements.txt
-├── LICENSE
-│
-├── data/
-│   ├── optimize/                        # 127 MOOT benchmark datasets
-│   ├── behaivior_data/                  
-│   ├── binary config/                   
-│   ├── config/                          
-│   ├── financial_data/                  
-│   ├── health_data/                     
-│   ├── hpo/                             
-│   ├── misc/                            
-│   ├── process/                         
-│   ├── rl/                              
-│   ├── sales_data/                      
-│   ├── systems/                         
-│   ├── test/                            
-│   └── dataset_summary.csv              # Some information about data
-│
-├── tools/
-│   ├── ezr.py                           # Core module of experiments: EZR
-│   ├── stats.py                         # Statistical tests used in experiments
-│   ├── causal_tools.py                  # Causal interventions investigated in RQ3
-│   └── aggregate_results.py             # Summarize raw results for each experiment
-│
-├── docs/figures/
-│   ├── Background/                      # Figures in Background section of manuscript
-│   ├── methods/                         # Figures in Method section of manuscript
-│   └── results/                         # Figures in Results section of manuscript
-│
-├── RQ0/                                 # All codes and results related to RQ0 experiments
-│   ├── README.md
-│   ├── code/
-│   │   └── sensitivity_analysis.py
-│   └── results/
-│
-├── RQ1/                                 # All codes and results related to RQ1 experiments
-│   ├── README.md
-│   ├── code/
-│   │   └── jaccard.py
-│   └── results/
-│
-├── RQ2/                                 # All codes and results related to RQ2 experiments
-│   ├── README.md
-│   ├── code/
-│   │   ├── all-together.py              # Wrap up experiment (Fig. 1 and Fig. 9 in manuscript)
-│   │   ├── signal-strength.py           # Signal Strength experiment  (Fig. 8, Top-Left)
-│   │   ├── sampling-strategy.py         # Sampling Strategy experiment(Fig. 8, Top-Right)
-│   │   ├── model-complexity.py          # Model Complexity experiment (Fig. 8, Bottom-Left)
-│   │   ├── math-instability.py          # Math instability experiment (Fig. 8, Bottom-Right)
-│   └── results/
-│       ├── all-together/       
-│       ├── signal-strength/         
-│       ├── sampling-strategy/        
-│       ├── model-complexity/           
-│       └── math-instability/            
-│
-├── RQ3/                                 # All codes and results related to RQ2 experiments
-│   ├── README.md
-│   ├── code/
-│   │   ├── causal.py                    # Confounder filtering + causal split criterion
-│   │   └── clusterings.py               # HDBSCAN, CURE, KMeans baselines
-│   └── results/
-│       ├── causal/          
-│       └── clusterings/  
-│
-├── runners/                             # Reproduction Package containing all runner files
-│   ├── rq0.sh
-│   ├── rq2-all-together.sh
-│   ├── rq2-signal-strength.sh
-│   ├── rq2-sampling-strategy.sh
-│   ├── rq2-math-instability.sh
-│   ├── rq2-model-complexity.sh
-│   ├── rq3-causal.sh
-│   └── rq3-clusterings.sh
-│
-└── [additional files described below]
-```
-
----
-
-## Datasets
-
-All experiments use the **[MOOT benchmark](https://arxiv.org/abs/2511.16882)** — 127 multi-objective SE optimization tasks spanning:
-
-| Category | # Datasets | Examples |
+| Paper | Question | Main finding |
 |---|---|---|
-| Specific Software Configurations | 25 | SS-A to SS-X, billing10k |
-| PromiseTune Software Configurations | 12 | 7z, BDBC, PostgreSQL, x264 |
-| Software Project Health | 35 | Health-ClosedIssues, Health-PRs |
-| Software Process Models | 12 | COC1000, POM3 A–D, XOMO |
-| Feature Models | 8 | FFM-*, FM-* |
-| Scrum | 3 | Scrum1k, Scrum10k, Scrum100k |
-| Financial | 4 | BankChurners, Loan, Telco-Churn |
-| Behavioral | 4 | HR-employeeAttrition, student dropout |
-| Cloud Configurations | 10 | Apache, SQL, X264, HSMGP |
-| Reinforcement Learning | 2 | A2C_Acrobot, A2C_CartPole |
-| Miscellaneous | 12 | auto93, Wine quality, Sales |
+| [RQ1 · The problem](RQ1/README.md) | Do repeated runs give the same recommendations? | On 52 of 127 datasets (41%), the SD of recommendation quality reached at least half the full dataset's SD. |
+| [RQ2 · Drivers and cost](RQ2/README.md) | Which configuration choices affect performance stability, and does a more stable setting worsen recommendation quality? | Mean recommendation SD fell by 21%. SD fell on 87 datasets. The refined setting ranked first or tied for first on 119 datasets (93.7%). |
+| [RQ3 · What remains](RQ3/README.md) | To what extent does instability persist across configurations and model families? | Tree similarity changed little. Even with refinement, only 23.2% of held-out cases met the prediction agreement threshold. Three clustering methods offered no consistent advantage. |
 
-Datasets range from **82 to 166,975 rows** and **3 to 1,044 decision variables**, with **1 to 8 optimization objectives**.
+The [dataset index](data/README.md) covers 106 software engineering tasks and 21 other tasks (Table 1). [Experiment settings](RQ2/README.md) correspond to Tables 3 and 4. The [figure index](docs/README.md) links the manuscript figures to the available evidence.
 
----
+## Check the saved results
 
-## Research Questions & Results
+Run these commands from the repository root with Python 3.12. The numerical summaries use only the standard library. Matplotlib is needed for the scatter plot.
 
-### RQ0 — The Problem: How prevalent is performance instability?
-
-> Under default EZR settings, 20 repeated runs agree on only **364 / 12,700 test cases (2.9%)**. With refined settings, this improves to **1,740 / 12,700 (13.7%)**. Even at the most permissive agreement threshold (σ = 1.0), agreement reaches only 31.7% and 65.8% respectively.
-
-📁 Code: [`RQ0/code/`](RQ0/code/)  
-📊 Results: [`RQ0/results/`](RQ0/results/)  
-🔁 [How to run the code?](#reproducing-results)
-
----
-
-### RQ1 — The Nature: Are structural and performance instability the same phenomenon?
-
-> **No.** Structural instability (measured via weighted Jaccard similarity between feature sets) remains high even under refined settings that substantially improve performance stability. Trees can be structurally diverse yet yield consistent optimization recommendations. The **Rashomon Effect** explains why: many structurally different models perform nearly equally well, making structural consistency an unachievable and unnecessary goal.
-
-📁 Code: [`RQ1/code/`](RQ1/code/)  
-📊 Results: [`RQ1/results/`](RQ1/results/)  
-🔁 [How to run the code?](#reproducing-results)
-
----
-
-### RQ2 — The Fixes: What configuration changes reduce performance instability?
-
-> Four factors were systematically investigated. The recommended configuration (below) improves stability by 36% on average and performance by 6% on average across all 127 datasets.
-
-| Factor | Default | **Recommended** | Effect |
-|---|---|---|---|
-| Labeling budget | 20 | **50** | Best Balance for performance, stability, and labeling cost |
-| Acquisition strategy | `xploit` | **`near`** | Large stability gain, little performance gain |
-| Min leaf size | 2 | **3** | Best balance of performance, stability, readability |
-| Splitting criterion | `entropy` | **`gini`** | Stability gain, zero performance cost |
-
-📁 Code: [`RQ2/code/`](RQ2/code/)  
-📊 Results: [`RQ2/results/`](RQ2/results/)  
-🔁 [How to run the code?](#reproducing-results)
-
----
-
-### RQ3 — The Limits: How reducible is performance instability?
-
-> Performance instability has a **data-inherent floor**. Even clustering methods designed to be more stable than decision trees reach at most **~51% agreement** across the benchmark. Causal augmentation (confounder filtering + causal split criterion) matches EZR on optimization performance and achieves more total agreements (1,740 vs. 2,390), and a narrow dataset-level advantage. The broader fix, if one exists, lies upstream: in **data collection, labeling quality, and measurement practices**.
-
-📁 Code: [`RQ3/code/`](RQ3/code/)  
-📊 Results: [`RQ3/results/`](RQ3/results/)  
-🔁 [How to run the code?](#reproducing-results)
-
----
-
-## Requirements
-
-- **Python** 3.10+
-- **OS**: Linux / macOS (tested on macOS 26.05)
-- Core dependencies: see `requirements.txt`
-
-Key libraries:
-
-| Library | Version | Purpose |
-|---|---|---|
-| `hdbscan` | ≥ 0.8 | HDBSCAN clustering baseline |
-| `numpy` | ≥ 1.24 | Numerical for Figures |
-| `pandas` | ≥ 2.0 | Data Handling for Figures |
-| `matplotlib` | ≥ 3.7 | Figures |
-
----
-
-## Installation
-
-```bash
-# 1. Clone this repository
-git clone https://github.com/[ANONYMOUS]/stability-evaluation.git
-cd stability-evaluation
-
-# 2. Create and activate a virtual environment
-python -m venv venv
-source venv/bin/activate       # Linux/macOS
-# venv\Scripts\activate        # Windows
-
-# 3. Install dependencies
-pip install -r requirements.txt
+```sh
+python3 tools/aggregate_results.py
+python3 RQ2/aggregate_agreement.py
+python3 RQ3/aggregate_refined.py
+python3 tools/summary.py
 ```
 
----
+## Run the experiments
 
-## Reproducing Results
-
-### Run individual RQs
-
-```bash
-# RQ0: Measure instability prevalence (sensitivity analysis)
-bash runners/rq0.sh
-
-# RQ1: Measure Structural instability
-python RQ1/code/jaccard.py
-
-# RQ2: Four-factor experiments (runs all four sub-experiments)
-bash runners/rq2-signal-strength.sh
-bash runners/rq2-sampling-strategy.sh
-bash runners/rq2-model-complexity.sh
-bash runners/rq2-math-instability.sh
-bash runners/rq2-all-together.sh
-
-# RQ3: Limits — causal pipeline and clustering baselines
-bash runners/rq3-causal.sh
-bash runners/rq3-clusterings.sh
+```sh
+python3 -m venv .venv
+source .venv/bin/activate
+python3 -m pip install -r requirements.txt
+python3 RQ1/main.py data/optimize/misc/auto93.csv
+python3 RQ2/main.py data/optimize/misc/auto93.csv
+python3 RQ3/taam_vs_std.py
 ```
 
-### Expected runtime
+The first two experiment commands print one dataset's results. The plot command reads saved results. To replace the per-dataset files and summaries for a full experiment, use the corresponding batch command.
 
-| Experiment | Approx. time |
-|---|---|
-| RQ0 | ~16 min |
-| RQ1 | ~33 min |
-| RQ2 - Signal Strength | ~47 mins |
-| RQ2 - Sampling Strategy | ~80 mins |
-| RQ2 - Model Complexity | ~50 mins |
-| RQ2 - Math Instability | ~24 mins |
-| RQ2 - all together | ~13 min |
-| RQ3 - Causal | ~25 mins |
-| RQ3 - Clustering | ~127 mins |
-
----
-
-## Key Findings Summary
-
-1. **Performance instability is pervasive.** Default SE optimizers agree on well under 10% of test cases across repeated runs.
-2. **Structural and performance instability are decoupled.** Chasing structural consistency is the wrong goal — consistent recommendations matter, not consistent trees.
-3. **Acquisition strategy is the highest-leverage, zero-cost fix.** Switching to `near` selection dramatically improves stability with no performance trade-off.
-4. **Gini beats Entropy for free.** Replacing the entropy splitting criterion with Gini yields stability gains with no performance cost.
-5. **A data-inherent stability floor exists.** Even clustering methods designed to be stable peak below 51% agreement — some instability reflects properties of the data, not the learner.
-6. **Causal augmentation helps when confounders are the cause.** It is a targeted intervention, not a universal fix.
-
----
-
-## License
-
-This repository is released under the [MIT License](LICENSE).
-
----
-
-## Citation
-```bibtex
-To be Completed ...
+```sh
+bash runners/run.sh RQ1
+bash runners/run.sh RQ2
+bash runners/run.sh agreement
 ```
 
----
-
-*For questions or issues with reproducibility, please open a GitHub Issue.*
+The four individual factor experiments have [separate scripts and coverage notes](RQ2/factors/README.md). The shared implementation lives in [tools/ezr.py](tools/ezr.py) and [tools/stats.py](tools/stats.py). See [LICENSE](LICENSE) for terms.

@@ -1,30 +1,22 @@
-PromiseTune Software System Configuration Datasets
-==========================================
+# PromiseTune software configuration
 
-Configurations from various software systems with the goal of performance optimization.
+[Table 1](../../README.md) · SE · 12 datasets used in RQ1–RQ3.
 
-<b>Datasets from:</b>
+| Dataset | Rows | Predictors | Objectives |
+|---|---:|---:|---:|
+| [7z](7z.csv) | 68640 | 14 | 1 |
+| [BDBC](BDBC.csv) | 2560 | 16 | 1 |
+| [HSQLDB](HSQLDB.csv) | 864 | 18 | 1 |
+| [LLVM](LLVM.csv) | 1024 | 10 | 1 |
+| [PostgreSQL](PostgreSQL.csv) | 19008 | 9 | 1 |
+| [dconvert](dconvert.csv) | 6764 | 18 | 1 |
+| [deeparch](deeparch.csv) | 4096 | 12 | 1 |
+| [exastencils](exastencils.csv) | 86058 | 12 | 1 |
+| [javagc](javagc.csv) | 166975 | 35 | 1 |
+| [redis](redis.csv) | 4400 | 9 | 1 |
+| [storm](storm.csv) | 1557 | 12 | 1 |
+| [x264](x264.csv) | 53662 | 17 | 1 |
 
-Chen, Pengzhou, and Tao Chen. "Promisetune: Unveiling causally promising and explainable configuration tuning." arXiv preprint arXiv:2507.05995 (2025).
+## Source notes
 
-## Available Datasets
-
-| Dataset | Description | Rows | X/Y |
-|---------|-------------|------|-----|
-| 7z | 7-Zip compression utility configuration performance data | 68,641 | 14/1 |
-| BDBC | Database system configuration tuning dataset | 2,561 | 16/1 |
-| dconvert | Data conversion tool configuration parameters | 6,765 | 18/1 |
-| deeparch | Deep learning architecture configuration dataset | 4,097 | 12/1 |
-| exastencils | Exascale stencil computation system configurations | 86,059 | 12/1 |
-| HSQLDB | HyperSQL Database configuration performance metrics | 865 | 18/1 |
-| javagc | Java garbage collection configuration tuning data | 166,976 | 35/1 |
-| LLVM | LLVM compiler configuration optimization dataset | 1,025 | 10/1 |
-| PostgreSQL | PostgreSQL database system configuration performance | 19,009 | 9/1 |
-| redis | Redis in-memory data store configuration dataset | 4,401 | 9/1 |
-| storm | Apache Storm distributed processing configuration | 1,558 | 12/1 |
-| x264 | x264 video encoder configuration optimization data | 53,663 | 17/1 |
-
-### Additional info
-
-PromiseTune paper:
-https://doi.org/10.48550/arXiv.2507.05995
+Source: Pengzhou Chen and Tao Chen, [PromiseTune](https://arxiv.org/abs/2507.05995) (2025).

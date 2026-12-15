@@ -1,58 +1,34 @@
-"""
-Aggregate CSV results from results/X/ directory.
-Each row represents a dataset, each column represents a treatment.
-"""
-import glob
-import os
-import pandas as pd
+"""Build the recommendation summaries from complete, per-dataset records."""
+import csv
 from pathlib import Path
 
-def aggregate_results_0(input_dir: str, output_dir: str = None):
-    """
-    Reads all CSV files from input_dir and aggregates them.
-    
-    Each CSV file has treatments in first column and metrics in other columns.
-    Output will have treatments as columns and datasets as rows.
-    """
-    input_path = Path(input_dir)
-    output_path = Path(output_dir) if output_dir else input_path
-    
-    # Find all CSV files
-    csv_files = sorted(input_path.glob("*.csv"))
-    
-    if not csv_files:
-        print(f"No CSV files found in {input_dir}")
-        return
-    
-    print(f"Found {len(csv_files)} CSV files")
-    
-    # Read all CSV files
-    columns = []
-    with open(csv_files[0], "r") as f:
-        for ln in f:
-            col = ln.split(",")[0]
-            if col not in columns: columns.append(col)
-    agg_all = pd.DataFrame(columns=columns)
-
-    for csv_file in csv_files:
-        dataset_name = csv_file.stem  # filename without extension
-        with open(csv_file, "r") as f:
-            tmp = {}
-            for ln in f:
-                data = ln.split(",")
-                tmp[data[0]] = data[1].strip()
-        agg_all = pd.concat([agg_all, pd.DataFrame([tmp])], ignore_index=True)
-    
-    output_file = output_path / f"aggregated.csv"
-    agg_all.to_csv(output_file, index=False)
-    print(f"\nSaved aggregation to: {output_file}")
-    print(agg_all.to_string(index=False))
-
-if __name__ == "__main__":
-    # Choose paths that contain raw CSV files. XX redirects to where all csv files exist
-    input_dir = "RQ1/results/"
-    output_dir = "RQ1/results/aggregates"
-
-    aggregate_results_0(input_dir, output_dir)
+ROOT = Path(__file__).resolve().parents[1]
 
 
+def aggregate(rq):
+    folder = ROOT / rq / 'results'
+    inputs = sorted(folder.glob('*.csv'))
+    datasets = {p.name for p in (ROOT / 'data/optimize').glob('*/*.csv')}
+    if len(datasets) != 127 or {p.name for p in inputs} != datasets:
+        raise ValueError(f'{rq} needs one result per dataset')
+    rows = []
+    for path in inputs:
+        row = {}
+        for line in path.read_text().splitlines():
+            key, value = line.split(',', 1)  # Keep the full list of 20 scores.
+            row[key.strip()] = value.strip()
+        if row['Dataset'] != path.stem or (rows and row.keys() != rows[0].keys()):
+            raise ValueError(f'Inconsistent result in {path}')
+        rows.append(row)
+    out = folder / 'aggregates/aggregated.csv'
+    out.parent.mkdir(exist_ok=True)
+    with out.open('w', newline='') as target:
+        writer = csv.DictWriter(target, fieldnames=rows[0], lineterminator='\n')
+        writer.writeheader()
+        writer.writerows(rows)
+    print(f'{rq}: {len(rows)} datasets')
+
+
+if __name__ == '__main__':
+    for rq in ('RQ1', 'RQ2'):
+        aggregate(rq)

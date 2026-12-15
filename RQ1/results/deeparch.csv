@@ -1,7 +1,6 @@
 Dataset, deeparch
-Init sugg. Med, 99.00
-Recom sugg. Med, 99.00
-Init Sugg. Std, 14.22
-Recom Sugg. Std, 6.82
-Init top?, 1
-Recom top?, 0
+All Sugg., [47, 73, 76, 76, 78, 78, 96, 97, 97, 99, 99, 99, 99, 99, 99, 99, 99, 99, 99, 99]
+Sugg. Med, 99.00
+Sugg. Std, 14.22
+dataset Std, 69.13
+Error, 75.09

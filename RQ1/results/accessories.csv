@@ -1,7 +1,6 @@
 Dataset, accessories
-Init sugg. Med, 2.00
-Recom sugg. Med, 3.00
-Init Sugg. Std, 4.54
-Recom Sugg. Std, 29.95
-Init top?, 1
-Recom top?, 0
+All Sugg., [0, 1, 1, 1, 2, 2, 2, 2, 2, 2, 2, 2, 2, 3, 3, 3, 3, 3, 3, 22]
+Sugg. Med, 2.00
+Sugg. Std, 4.54
+dataset Std, 6.52
+Error, 391.84

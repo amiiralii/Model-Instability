@@ -1,18 +1,21 @@
-| DATASET | Category | 
-| ----------- | ----------- |
-| COC1000 | A | 
-| nasa93dem | B | 
-| pom3a | A | 
-| pom3b | A | 
-| pom3c | A | 
-| pom3d | A | 
-| xomo_flight | B | 
-| xomo_ground | B | 
-| xomo_osp | B | 
-| xomo_osp2 | B | 
+# Process models
 
-# Details
+[Table 1](../../README.md) · SE · 10 datasets used in RQ1–RQ3.
 
+| Dataset | Rows | Predictors | Objectives |
+|---|---:|---:|---:|
+| [coc1000](coc1000.csv) | 1000 | 20 | 5 |
+| [nasa93dem](nasa93dem.csv) | 93 | 22 | 3 |
+| [pom3a](pom3a.csv) | 20000 | 9 | 3 |
+| [pom3b](pom3b.csv) | 20000 | 9 | 3 |
+| [pom3c](pom3c.csv) | 20000 | 9 | 3 |
+| [pom3d](pom3d.csv) | 500 | 9 | 3 |
+| [xomo_flight](xomo_flight.csv) | 10000 | 24 | 4 |
+| [xomo_ground](xomo_ground.csv) | 10000 | 24 | 4 |
+| [xomo_osp](xomo_osp.csv) | 10000 | 24 | 4 |
+| [xomo_osp2](xomo_osp2.csv) | 10000 | 24 | 4 |
+
+## Source notes
 
 ### COC1000
 
@@ -32,8 +35,8 @@ nasa93dem is another example of a COCOMO-like software process model representin
 ### POM3 (A-D)
 
 The POM3 model is a tool for exploring the management challenge of agile development balancing idlerates,completion rates and overall cost. More specifically:
- * In the agile world, projects terminate after achieving a completion rate of X% (X<100) of its required tasks; 
- * Team members become idle if forced to wait for a yet-to-be finished task from other teams; 
+ * In the agile world, projects terminate after achieving a completion rate of X% (X<100) of its required tasks;
+ * Team members become idle if forced to wait for a yet-to-be finished task from other teams;
  * To lower the idle rate and improve the completion rate, management can hire staff, but this increases the overall cost.
 
 The POM3 model simulates the Boehm and Turner model of agile programming. For the four models present here they increase in complexity where D is more complex than C which in turn is more complex than B and B is more complex than A.
@@ -49,6 +52,3 @@ XOMO introduced by Dr. Tim Menzies, is a general framework for Monte Carlo simul
  * Reduce months.
 
 The available XOMO models here all come from NASA's Jet Propulsion Laboratory. Where Flight and Ground are general descriptions of  all JPL's flight and ground software. While OSP and OSP2 are two versions of the flight guidance system of the Orbital Space Plane. In terms of complexity we know that OSP and OSP2 are similar, with Ground being a bit more complex and finally Flight being the most complex of all.
-
-
-

@@ -1,3 +1,16 @@
+# Financial data
+
+[Table 1](../../README.md) · Other · 4 datasets used in RQ1–RQ3.
+
+| Dataset | Rows | Predictors | Objectives |
+|---|---:|---:|---:|
+| [BankChurners](BankChurners.csv) | 10127 | 19 | 4 |
+| [Loan](Loan.csv) | 20000 | 31 | 5 |
+| [WA_Fn-UseC_-Telco-Customer-Churn](WA_Fn-UseC_-Telco-Customer-Churn.csv) | 7043 | 19 | 2 |
+| [home_data_for_ml_course](home_data_for_ml_course.csv) | 1460 | 77 | 4 |
+
+## Source notes
+
 ## BankChurners Dataset
 
 - **Rows**: 10,127 customer records

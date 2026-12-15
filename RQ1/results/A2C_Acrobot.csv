@@ -1,7 +1,6 @@
 Dataset, A2C_Acrobot
-Init sugg. Med, 58.00
-Recom sugg. Med, 55.00
-Init Sugg. Std, 17.20
-Recom Sugg. Std, 17.89
-Init top?, 1
-Recom top?, 1
+All Sugg., [42, 42, 42, 43, 45, 46, 48, 52, 53, 55, 58, 61, 61, 61, 62, 62, 73, 77, 100, 100]
+Sugg. Med, 58.00
+Sugg. Std, 17.20
+dataset Std, 38.02
+Error, 156.89

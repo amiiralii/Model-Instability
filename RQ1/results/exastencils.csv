@@ -1,7 +1,6 @@
 Dataset, exastencils
-Init sugg. Med, 81.00
-Recom sugg. Med, 77.00
-Init Sugg. Std, 9.92
-Recom Sugg. Std, 9.75
-Init top?, 0
-Recom top?, 1
+All Sugg., [61, 66, 73, 76, 76, 76, 77, 78, 79, 81, 81, 84, 86, 91, 91, 92, 94, 95, 95, 95]
+Sugg. Med, 81.00
+Sugg. Std, 9.92
+dataset Std, 70.65
+Error, 88.10

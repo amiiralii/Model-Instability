@@ -1,7 +1,6 @@
 Dataset, PostgreSQL
-Init sugg. Med, 92.00
-Recom sugg. Med, 92.00
-Init Sugg. Std, 2.80
-Recom Sugg. Std, 3.41
-Init top?, 1
-Recom top?, 1
+All Sugg., [88, 90, 90, 90, 91, 91, 91, 91, 91, 92, 92, 92, 93, 93, 94, 96, 96, 97, 97, 98]
+Sugg. Med, 92.00
+Sugg. Std, 2.80
+dataset Std, 182.20
+Error, 33.35

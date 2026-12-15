@@ -1,7 +1,6 @@
 Dataset, Health-ClosedIssues0008
-Init sugg. Med, 70.00
-Recom sugg. Med, 78.00
-Init Sugg. Std, 17.45
-Recom Sugg. Std, 10.26
-Init top?, 1
-Recom top?, 0
+All Sugg., [11, 44, 46, 64, 65, 65, 67, 69, 69, 70, 72, 72, 76, 76, 77, 82, 84, 85, 86, 86]
+Sugg. Med, 72.00
+Sugg. Std, 17.74
+dataset Std, 30.33
+Error, 150.67

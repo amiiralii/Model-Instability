@@ -1,7 +1,6 @@
 Dataset, Health-ClosedPRs0000
-Init sugg. Med, 100.00
-Recom sugg. Med, 100.00
-Init Sugg. Std, 0.00
-Recom Sugg. Std, 0.00
-Init top?, 1
-Recom top?, 1
+All Sugg., [100, 100, 100, 100, 100, 100, 100, 100, 100, 100, 100, 100, 100, 100, 100, 100, 100, 100, 100, 100]
+Sugg. Med, 100.00
+Sugg. Std, 0.00
+dataset Std, 140.97
+Error, 0.00

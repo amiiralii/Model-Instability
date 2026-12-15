@@ -1,7 +1,6 @@
 Dataset, coc1000
-Init sugg. Med, 49.00
-Recom sugg. Med, 61.00
-Init Sugg. Std, 23.33
-Recom Sugg. Std, 20.88
-Init top?, 1
-Recom top?, 0
+All Sugg., [16, 17, 21, 25, 27, 27, 29, 32, 42, 42, 49, 50, 51, 52, 55, 57, 74, 86, 86, 91]
+Sugg. Med, 49.00
+Sugg. Std, 23.33
+dataset Std, 33.62
+Error, 232.95

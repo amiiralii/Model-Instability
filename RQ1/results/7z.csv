@@ -1,7 +1,6 @@
 Dataset, 7z
-Init sugg. Med, 98.00
-Recom sugg. Med, 98.00
-Init Sugg. Std, 3.91
-Recom Sugg. Std, 3.85
-Init top?, 1
-Recom top?, 1
+All Sugg., [85, 91, 91, 91, 94, 94, 97, 98, 98, 98, 98, 98, 98, 99, 99, 99, 99, 99, 99, 99]
+Sugg. Med, 98.00
+Sugg. Std, 3.91
+dataset Std, 138.69
+Error, 22.07

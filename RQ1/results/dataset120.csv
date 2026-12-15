@@ -1,7 +1,6 @@
 Dataset, dataset120
-Init sugg. Med, 100.00
-Recom sugg. Med, 100.00
-Init Sugg. Std, 43.31
-Recom Sugg. Std, 31.12
-Init top?, 1
-Recom top?, 1
+All Sugg., [-27, -27, 36, 36, 36, 36, 100, 100, 100, 100, 100, 100, 100, 100, 100, 100, 100, 100, 100, 100]
+Sugg. Med, 100.00
+Sugg. Std, 43.31
+dataset Std, 45.20
+Error, 220.55

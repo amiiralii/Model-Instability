@@ -1,7 +1,6 @@
 Dataset, SS-O
-Init sugg. Med, 66.00
-Recom sugg. Med, 69.00
-Init Sugg. Std, 22.63
-Recom Sugg. Std, 20.52
-Init top?, 1
-Recom top?, 1
+All Sugg., [23, 30, 31, 34, 42, 50, 53, 60, 60, 62, 66, 67, 69, 73, 78, 81, 81, 95, 95, 100]
+Sugg. Med, 66.00
+Sugg. Std, 22.63
+dataset Std, 47.43
+Error, 191.17

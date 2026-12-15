@@ -1,7 +1,6 @@
 Dataset, Scrum100k
-Init sugg. Med, 44.00
-Recom sugg. Med, 61.00
-Init Sugg. Std, 14.39
-Recom Sugg. Std, 16.72
-Init top?, 1
-Recom top?, 0
+All Sugg., [24, 30, 30, 31, 34, 34, 36, 40, 42, 43, 44, 47, 48, 50, 51, 51, 57, 64, 73, 78]
+Sugg. Med, 44.00
+Sugg. Std, 14.39
+dataset Std, 30.87
+Error, 247.12

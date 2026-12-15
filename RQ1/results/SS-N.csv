@@ -1,7 +1,6 @@
 Dataset, SS-N
-Init sugg. Med, 48.00
-Recom sugg. Med, 28.00
-Init Sugg. Std, 16.74
-Recom Sugg. Std, 18.08
-Init top?, 1
-Recom top?, 1
+All Sugg., [21, 21, 22, 22, 24, 26, 27, 28, 35, 41, 48, 49, 49, 50, 50, 51, 52, 55, 64, 81]
+Sugg. Med, 48.00
+Sugg. Std, 16.74
+dataset Std, 23.52
+Error, 238.72

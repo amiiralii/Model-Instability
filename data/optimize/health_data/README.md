@@ -1,3 +1,15 @@
+# Health data
+
+[Table 1](../../README.md) · Other · 3 datasets used in RQ1–RQ3.
+
+| Dataset | Rows | Predictors | Objectives |
+|---|---:|---:|---:|
+| [Data_COVID19_Indonesia](Data_COVID19_Indonesia.csv) | 21759 | 35 | 3 |
+| [Life_Expectancy_Data](Life_Expectancy_Data.csv) | 2938 | 20 | 2 |
+| [Medical_Data_and_Hospital_Readmissions](Medical_Data_and_Hospital_Readmissions.csv) | 25000 | 64 | 1 |
+
+## Source notes
+
 ## Data_COVID19_Indonesia Dataset
 - **Rows**: 21,759 records
 - **X columns**: 35 features (date, location codes, geographical info, case metrics, demographic data)

@@ -1,7 +1,6 @@
 Dataset, SQL_AllMeasurements
-Init sugg. Med, 63.00
-Recom sugg. Med, 71.00
-Init Sugg. Std, 12.81
-Recom Sugg. Std, 19.56
-Init top?, 1
-Recom top?, 0
+All Sugg., [38, 41, 42, 45, 46, 52, 53, 55, 61, 63, 63, 66, 66, 69, 69, 70, 70, 72, 73, 85]
+Sugg. Med, 63.00
+Sugg. Std, 12.81
+dataset Std, 39.47
+Error, 177.68
