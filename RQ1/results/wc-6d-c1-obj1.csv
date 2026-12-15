@@ -1,7 +1,6 @@
 Dataset, wc-6d-c1-obj1
-Init sugg. Med, 99.00
-Recom sugg. Med, 99.00
-Init Sugg. Std, 7.34
-Recom Sugg. Std, 8.37
-Init top?, 1
-Recom top?, 0
+All Sugg., [70, 82, 92, 98, 98, 98, 98, 98, 99, 99, 99, 99, 99, 99, 99, 99, 99, 99, 99, 100]
+Sugg. Med, 99.00
+Sugg. Std, 7.34
+dataset Std, 72.16
+Error, 35.51

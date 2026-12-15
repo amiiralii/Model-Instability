@@ -1,7 +1,6 @@
 Dataset, Marketing_Analytics
-Init sugg. Med, 58.00
-Recom sugg. Med, 57.00
-Init Sugg. Std, 19.46
-Recom Sugg. Std, 20.48
-Init top?, 1
-Recom top?, 1
+All Sugg., [9, 35, 41, 44, 45, 45, 47, 47, 47, 48, 58, 58, 63, 64, 69, 69, 69, 71, 85, 100]
+Sugg. Med, 58.00
+Sugg. Std, 19.46
+dataset Std, 26.97
+Error, 203.58

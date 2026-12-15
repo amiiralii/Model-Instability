@@ -1,7 +1,6 @@
 Dataset, Life_Expectancy_Data
-Init sugg. Med, 81.00
-Recom sugg. Med, 94.00
-Init Sugg. Std, 15.64
-Recom Sugg. Std, 5.92
-Init top?, 1
-Recom top?, 0
+All Sugg., [40, 54, 56, 58, 59, 60, 74, 77, 79, 81, 81, 84, 86, 87, 88, 88, 88, 89, 93, 95]
+Sugg. Med, 81.00
+Sugg. Std, 15.64
+dataset Std, 46.79
+Error, 120.30

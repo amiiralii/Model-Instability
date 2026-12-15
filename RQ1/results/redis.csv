@@ -1,7 +1,6 @@
 Dataset, redis
-Init sugg. Med, 29.00
-Recom sugg. Med, 33.00
-Init Sugg. Std, 10.79
-Recom Sugg. Std, 11.12
-Init top?, 1
-Recom top?, 1
+All Sugg., [17, 21, 21, 21, 25, 27, 27, 27, 29, 29, 29, 32, 32, 33, 33, 34, 34, 40, 43, 68]
+Sugg. Med, 29.00
+Sugg. Std, 10.79
+dataset Std, 21.45
+Error, 268.08

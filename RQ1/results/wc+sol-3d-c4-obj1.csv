@@ -1,7 +1,6 @@
 Dataset, wc+sol-3d-c4-obj1
-Init sugg. Med, 99.00
-Recom sugg. Med, 99.00
-Init Sugg. Std, 3.56
-Recom Sugg. Std, 0.88
-Init top?, 1
-Recom top?, 0
+All Sugg., [85, 94, 94, 94, 99, 99, 99, 99, 99, 99, 99, 99, 99, 99, 99, 99, 99, 100, 100, 100]
+Sugg. Med, 99.00
+Sugg. Std, 3.56
+dataset Std, 73.28
+Error, 17.72

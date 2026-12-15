@@ -1,7 +1,6 @@
 Dataset, SS-X
-Init sugg. Med, 59.00
-Recom sugg. Med, 65.00
-Init Sugg. Std, 17.66
-Recom Sugg. Std, 2.77
-Init top?, 1
-Recom top?, 0
+All Sugg., [23, 25, 25, 26, 26, 27, 28, 31, 55, 56, 59, 60, 61, 62, 63, 63, 63, 63, 64, 64]
+Sugg. Med, 59.00
+Sugg. Std, 17.66
+dataset Std, 29.74
+Error, 245.51

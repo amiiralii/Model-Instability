@@ -1,6 +1,0 @@
-Dataset, storm
-Init-quality, 1
-Rfn-quality, 1
-best-quality, init, rfn
-Init-stability, 0.45
-Rfn-stability, 0.31

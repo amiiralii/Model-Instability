@@ -1,7 +1,6 @@
 Dataset, Loan
-Init sugg. Med, 57.00
-Recom sugg. Med, 61.00
-Init Sugg. Std, 20.02
-Recom Sugg. Std, 18.37
-Init top?, 1
-Recom top?, 0
+All Sugg., [14, 26, 30, 30, 31, 34, 37, 38, 45, 47, 57, 57, 58, 62, 65, 69, 74, 76, 81, 84]
+Sugg. Med, 57.00
+Sugg. Std, 20.37
+dataset Std, 25.14
+Error, 231.29

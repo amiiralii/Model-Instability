@@ -1,7 +1,6 @@
 Dataset, socks
-Init sugg. Med, 100.00
-Recom sugg. Med, 100.00
-Init Sugg. Std, 12.44
-Recom Sugg. Std, 10.26
-Init top?, 1
-Recom top?, 1
+All Sugg., [72, 72, 72, 72, 72, 100, 100, 100, 100, 100, 100, 100, 100, 100, 100, 100, 100, 100, 100, 100]
+Sugg. Med, 100.00
+Sugg. Std, 12.44
+dataset Std, 54.10
+Error, 62.61

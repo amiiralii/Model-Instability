@@ -1,7 +1,6 @@
 Dataset, SS-W
-Init sugg. Med, 35.00
-Recom sugg. Med, 44.00
-Init Sugg. Std, 17.06
-Recom Sugg. Std, 11.17
-Init top?, 1
-Recom top?, 0
+All Sugg., [-2, 14, 25, 26, 26, 28, 33, 33, 33, 35, 35, 36, 38, 42, 53, 53, 54, 55, 65, 69]
+Sugg. Med, 35.00
+Sugg. Std, 17.06
+dataset Std, 24.53
+Error, 281.08

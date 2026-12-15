@@ -1,7 +1,6 @@
 Dataset, nasa93dem
-Init sugg. Med, 75.00
-Recom sugg. Med, 72.00
-Init Sugg. Std, 26.12
-Recom Sugg. Std, 24.44
-Init top?, 0
-Recom top?, 1
+All Sugg., [25, 31, 32, 45, 62, 67, 67, 72, 72, 74, 75, 97, 100, 100, 100, 100, 100, 100, 100, 100]
+Sugg. Med, 75.00
+Sugg. Std, 26.12
+dataset Std, 33.34
+Error, 115.27

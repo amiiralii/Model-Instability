@@ -1,3 +1,17 @@
+# Sales data
+
+[Table 1](../../README.md) · Other · 5 datasets used in RQ1–RQ3.
+
+| Dataset | Rows | Predictors | Objectives |
+|---|---:|---:|---:|
+| [Marketing_Analytics](Marketing_Analytics.csv) | 2205 | 31 | 8 |
+| [accessories](accessories.csv) | 1121 | 14 | 2 |
+| [dress-up](dress-up.csv) | 913 | 20 | 2 |
+| [socks](socks.csv) | 350 | 20 | 1 |
+| [wallpaper](wallpaper.csv) | 247 | 22 | 2 |
+
+## Source notes
+
 ## Customer_Marketing Dataset
 - **Rows**: 2205 records
 - **X columns**: 31 features (income, household composition, product spending, campaign acceptance, demographics, education level)

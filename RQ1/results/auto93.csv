@@ -1,7 +1,6 @@
 Dataset, auto93
-Init sugg. Med, 77.00
-Recom sugg. Med, 92.00
-Init Sugg. Std, 14.00
-Recom Sugg. Std, 9.91
-Init top?, 1
-Recom top?, 0
+All Sugg., [52, 59, 59, 63, 66, 72, 72, 72, 76, 77, 77, 78, 78, 80, 80, 92, 92, 100, 100, 100]
+Sugg. Med, 77.00
+Sugg. Std, 14.00
+dataset Std, 41.34
+Error, 103.41

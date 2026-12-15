@@ -1,7 +1,6 @@
 Dataset, player_statistics_cleaned_final
-Init sugg. Med, 74.00
-Recom sugg. Med, 74.00
-Init Sugg. Std, 8.55
-Recom Sugg. Std, 12.05
-Init top?, 1
-Recom top?, 1
+All Sugg., [70, 72, 72, 72, 72, 74, 74, 74, 74, 74, 74, 79, 79, 83, 83, 83, 83, 83, 100, 100]
+Sugg. Med, 74.00
+Sugg. Std, 8.55
+dataset Std, 52.45
+Error, 60.52

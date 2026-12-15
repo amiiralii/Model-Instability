@@ -1,7 +1,6 @@
 Dataset, pom3c
-Init sugg. Med, 43.00
-Recom sugg. Med, 50.00
-Init Sugg. Std, 18.68
-Recom Sugg. Std, 18.31
-Init top?, 1
-Recom top?, 1
+All Sugg., [8, 13, 25, 28, 33, 34, 38, 39, 40, 42, 43, 47, 49, 50, 59, 60, 60, 64, 64, 87]
+Sugg. Med, 43.00
+Sugg. Std, 18.68
+dataset Std, 24.27
+Error, 240.68

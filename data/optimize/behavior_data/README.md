@@ -1,3 +1,16 @@
+# Behavioral data
+
+[Table 1](../../README.md) · Other · 4 datasets used in RQ1–RQ3.
+
+| Dataset | Rows | Predictors | Objectives |
+|---|---:|---:|---:|
+| [WA_Fn-UseC_-HR-Employee-Attrition](WA_Fn-UseC_-HR-Employee-Attrition.csv) | 1470 | 32 | 3 |
+| [all_players](all_players.csv) | 17737 | 55 | 2 |
+| [player_statistics_cleaned_final](player_statistics_cleaned_final.csv) | 81 | 26 | 1 |
+| [student_dropout](student_dropout.csv) | 649 | 33 | 1 |
+
+## Source notes
+
 # Dataset Descriptions
 
 
@@ -13,7 +26,7 @@ This dataset contains information about football (soccer) players, likely from a
 ### Features Include:
 - **Basic Information**: Rank, Name, Overall Rating (OVR), Position, Age, Nation, Team, League
 - **Main Attributes**: Pace (PAC), Shooting (SHO), Passing (PAS), Dribbling (DRI), Defense (DEF), Physical (PHY)
-- **Detailed Skills**: 
+- **Detailed Skills**:
   - Speed metrics (Acceleration, Sprint Speed)
   - Shooting abilities (Positioning, Finishing, Shot Power, Long Shots, Volleys)
   - Passing abilities (Vision, Crossing, Free Kick Accuracy, Short/Long Passing, Curve)

@@ -1,7 +1,6 @@
 Dataset, Health-ClosedPRs0008
-Init sugg. Med, 76.00
-Recom sugg. Med, 76.00
-Init Sugg. Std, 38.94
-Recom Sugg. Std, 37.06
-Init top?, 1
-Recom top?, 1
+All Sugg., [-1, -1, -1, -1, -1, -1, 76, 76, 76, 76, 76, 76, 76, 76, 76, 76, 89, 89, 93, 98]
+Sugg. Med, 76.00
+Sugg. Std, 38.94
+dataset Std, 16.25
+Error, 252.17

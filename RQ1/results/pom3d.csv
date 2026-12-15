@@ -1,7 +1,6 @@
 Dataset, pom3d
-Init sugg. Med, 82.00
-Recom sugg. Med, 75.00
-Init Sugg. Std, 15.78
-Recom Sugg. Std, 18.14
-Init top?, 0
-Recom top?, 1
+All Sugg., [30, 58, 64, 71, 72, 73, 75, 76, 81, 81, 82, 85, 85, 88, 88, 88, 88, 93, 100, 100]
+Sugg. Med, 82.00
+Sugg. Std, 15.78
+dataset Std, 49.15
+Error, 102.91

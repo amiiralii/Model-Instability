@@ -1,7 +1,6 @@
 Dataset, javagc
-Init sugg. Med, 92.00
-Recom sugg. Med, 92.00
-Init Sugg. Std, 3.59
-Recom Sugg. Std, 4.06
-Init top?, 1
-Recom top?, 1
+All Sugg., [85, 86, 87, 88, 90, 91, 91, 91, 91, 91, 92, 92, 92, 93, 95, 95, 96, 97, 97, 97]
+Sugg. Med, 92.00
+Sugg. Std, 3.59
+dataset Std, 187.38
+Error, 36.12

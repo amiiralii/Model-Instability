@@ -1,7 +1,6 @@
 Dataset, home_data_for_ml_course
-Init sugg. Med, 28.00
-Recom sugg. Med, 39.00
-Init Sugg. Std, 15.32
-Recom Sugg. Std, 16.32
-Init top?, 1
-Recom top?, 0
+All Sugg., [5, 12, 14, 15, 16, 19, 19, 25, 27, 28, 28, 32, 33, 33, 33, 33, 49, 51, 55, 63]
+Sugg. Med, 28.00
+Sugg. Std, 15.32
+dataset Std, 13.77
+Error, 249.73

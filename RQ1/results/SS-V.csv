@@ -1,7 +1,6 @@
 Dataset, SS-V
-Init sugg. Med, 61.00
-Recom sugg. Med, 81.00
-Init Sugg. Std, 23.57
-Recom Sugg. Std, 20.16
-Init top?, 1
-Recom top?, 0
+All Sugg., [22, 27, 28, 36, 50, 50, 51, 54, 55, 60, 61, 63, 64, 86, 86, 86, 87, 92, 94, 95]
+Sugg. Med, 61.00
+Sugg. Std, 23.57
+dataset Std, 38.83
+Error, 190.62

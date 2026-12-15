@@ -1,7 +1,6 @@
 Dataset, Health-Commits0009
-Init sugg. Med, 73.00
-Recom sugg. Med, 73.00
-Init Sugg. Std, 11.74
-Recom Sugg. Std, 10.39
-Init top?, 1
-Recom top?, 1
+All Sugg., [45, 53, 53, 55, 59, 61, 65, 66, 66, 72, 73, 73, 74, 77, 78, 82, 82, 83, 83, 83]
+Sugg. Med, 73.00
+Sugg. Std, 11.74
+dataset Std, 61.16
+Error, 144.91

@@ -1,7 +1,6 @@
 Dataset, sol-6d-c2-obj1
-Init sugg. Med, 93.00
-Recom sugg. Med, 94.00
-Init Sugg. Std, 1.88
-Recom Sugg. Std, 0.94
-Init top?, 1
-Recom top?, 0
+All Sugg., [92, 92, 92, 92, 92, 92, 92, 92, 93, 93, 93, 93, 93, 93, 93, 93, 94, 94, 96, 100]
+Sugg. Med, 93.00
+Sugg. Std, 1.88
+dataset Std, 85.23
+Error, 25.75

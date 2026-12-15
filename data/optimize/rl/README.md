@@ -1,7 +1,13 @@
-Reinforcement Learning Hyperparameter Optimization Datasets
-===========================================================
+# Reinforcement learning
 
-DATASET
+[Table 1](../../README.md) · Other · 2 datasets used in RQ1–RQ3.
+
+| Dataset | Rows | Predictors | Objectives |
+|---|---:|---:|---:|
+| [A2C_Acrobot](A2C_Acrobot.csv) | 223 | 10 | 3 |
+| [A2C_CartPole](A2C_CartPole.csv) | 317 | 7 | 4 |
+
+## Source notes
 
 Description
 

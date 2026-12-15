@@ -1,7 +1,6 @@
 Dataset, WA_Fn-UseC_-HR-Employee-Attrition
-Init sugg. Med, 69.00
-Recom sugg. Med, 85.00
-Init Sugg. Std, 16.89
-Recom Sugg. Std, 11.42
-Init top?, 1
-Recom top?, 0
+All Sugg., [36, 44, 51, 52, 57, 62, 62, 62, 67, 69, 69, 69, 72, 75, 75, 76, 85, 92, 92, 97]
+Sugg. Med, 69.00
+Sugg. Std, 15.96
+dataset Std, 30.38
+Error, 145.19

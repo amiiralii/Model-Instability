@@ -1,7 +1,6 @@
 Dataset, SS-S
-Init sugg. Med, 99.00
-Recom sugg. Med, 98.00
-Init Sugg. Std, 4.30
-Recom Sugg. Std, 7.11
-Init top?, 0
-Recom top?, 1
+All Sugg., [87, 87, 91, 91, 92, 93, 93, 93, 98, 98, 99, 99, 99, 99, 99, 99, 99, 99, 99, 99]
+Sugg. Med, 99.00
+Sugg. Std, 4.30
+dataset Std, 83.63
+Error, 24.70
